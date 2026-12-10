@@ -1,4 +1,11 @@
-# Liffey
+<p>
+  <a href="https://liffey.ai">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/logo-white.svg">
+      <img src="assets/logo-black.svg" alt="Liffey" width="180">
+    </picture>
+  </a>
+</p>
 
 Liffey builds commercial brains. How you win, in every buyer document.
 
